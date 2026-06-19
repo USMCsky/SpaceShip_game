@@ -1,4 +1,4 @@
-# SpaceShip_game
+# Simple Spaceship Game
 
 A simple, engaging arcade-style game built with **MonoGame** where players control a spaceship and dodge incoming asteroids. The game features persistent high score tracking to keep players motivated.
 
